@@ -1,80 +1,37 @@
 # Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
 
 # AIM:
-To develop the Student Online Exam Registration System using Star UML tool.
-
+To develop the Online Examination System using Star UML.
 # SRS (Procedure):
-**STEP 1:**
+Step 1: Problem Identification Manual exam registration causes errors, delays, and difficulty in managing student data. The system aims to automate online exam registration, fee payment, and admit card generation.
 
-Student Online Exam Registration System is required to replace the manual process of registering students, managing student details, and maintaining academic records.
+Step 2: Requirement Analysis Users: Student, Admin, and Exam Coordinator. Main Functions: Student login, exam registration, subject selection, fee payment, and admit card download. Non-Functional Needs: Data security, reliability, user-friendly interface, and fast processing.
 
-**STEP 2:**
+Step 3: System Design Create UML diagrams: Use Case, Class, Activity, Sequence, Communication, and Package diagrams. Design database tables for Students, Exams, Subjects, Payments, and Admit Cards.
+# DIAGRAMS:
+## USE CASE DIAGRAM
 
-Manual processes cause difficulties in maintaining student records, verifying documents, managing course details, and handling registration.
+<img width="792" height="762" alt="image" src="https://github.com/user-attachments/assets/935edffd-3d41-459c-ac2d-6241c8361603" />
 
-**STEP 3:**
+## CLASS DIAGRAM
 
-Students face challenges in creating accounts, submitting applications, selecting courses, uploading documents, and checking registration status.
+<img width="666" height="436" alt="image" src="https://github.com/user-attachments/assets/9f9acb75-31e2-4be4-8c94-cde943eb7522" />
 
-**STEP 4:**
+## COMMUNICTION DIAGRAM:
 
-College administrators need an automated system to manage student details, course information, registrations, document verification, and academic records.
+<img width="825" height="697" alt="image" src="https://github.com/user-attachments/assets/4ddbaefc-7e9a-45c8-8783-e35ef5e0b740" />
 
-**STEP 5:**
+## PACKAGE DIAGRAM:
 
-The system should support student registration, login, course selection, document upload, application verification, fee payment, and report generation.
-
-**STEP 6:**
-
-It must provide secure access for students, administrators, and staff while protecting student information and ensuring data security.
-# UML DIAGRAM 
-
-## USECASE DIAGRAM:
-
-<img width="1067" height="887" alt="image" src="https://github.com/user-attachments/assets/7f7fe320-d28e-4965-a153-13b3d3fd60f3" />
-
-
-
-
-## CLASS DIAGRAM:
-
-<img width="1217" height="887" alt="image" src="https://github.com/user-attachments/assets/8ebc3763-452e-4bea-860c-1353e10b8f69" />
-
-
-
-## SEQUENCE DIAGRAM:
-
-<img width="1221" height="892" alt="image" src="https://github.com/user-attachments/assets/b010a38c-10c3-4425-ae1b-2baeee85b67b" />
-
-
-
-
-## COMMUNICATION DIAGRAM:
-
-<img width="1167" height="877" alt="image" src="https://github.com/user-attachments/assets/c0520605-f983-49e3-8cc1-4db453f5c9f8" />
-
-
-
-
+<img width="831" height="545" alt="image" src="https://github.com/user-attachments/assets/270bc4c0-31d3-4c7e-a6bb-c08a9cf3b4df" />
 
 ## ACTIVITY DIAGRAM:
 
-<img width="936" height="891" alt="image" src="https://github.com/user-attachments/assets/f9740e80-84db-44be-beac-07f78179d7d9" />
+<img width="342" height="662" alt="image" src="https://github.com/user-attachments/assets/4142b390-be96-47c5-89af-a5c197b84cfd" />
 
+## SEQUENCE DIAGRAM
 
+<img width="1018" height="796" alt="image" src="https://github.com/user-attachments/assets/5153317d-8004-472d-aefa-872ee1407b53" />
 
-
-## PACKAGE DIAGRAM:
-<img width="997" height="801" alt="image" src="https://github.com/user-attachments/assets/166f35e8-a158-430f-9850-a93876dbc551" />
-
-
-
-
-
-
-
-## RESULT:
-
-Thus the Student Online Exam Registration system project was executed and the output was verified.
-
-
+# RESULT:
+Thus the program is verified succeccfully.
